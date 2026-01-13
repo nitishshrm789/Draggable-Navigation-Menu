@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Draggable Navigation Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background -->
+    <div class="background"></div>
+
+    <!-- Draggable Navigation Menu -->
+    <nav class="navbar" id="navbar" draggable="false">
+        <!-- Drag Handle Header -->
+        <div class="navbar-header">
+            <div class="drag-handle">
+                <span class="handle-icon">☰</span>
+                <span class="menu-title">Menu</span>
+            </div>
+            <button class="collapse-btn" id="collapseBtn" aria-label="Collapse Menu">−</button>
+        </div>
+
+        <!-- Navigation Links -->
+        <ul class="nav-list">
+            <li class="nav-item">
+                <a href="#home" class="nav-link">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-text">Home</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#about" class="nav-link">
+                    <span class="nav-icon">👤</span>
+                    <span class="nav-text">About</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#services" class="nav-link">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-text">Services</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#portfolio" class="nav-link">
+                    <span class="nav-icon">🎨</span>
+                    <span class="nav-text">Portfolio</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#contact" class="nav-link">
+                    <span class="nav-icon">📧</span>
+                    <span class="nav-text">Contact</span>
+                </a>
+            </li>
+        </ul>
+
+        <!-- Footer Info -->
+        <div class="navbar-footer">
+            <p class="drag-hint">Drag to move • Click to collapse</p>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section id="home" class="content-section">
+            <h1>Welcome to Draggable Navigation Menu</h1>
+            <p>Drag the navigation menu around the screen. It's fully customizable and responsive!</p>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>About</h2>
+            <p>This is a modern draggable navigation menu built with vanilla HTML, CSS, and JavaScript.</p>
+        </section>
+
+        <section id="services" class="content-section">
+            <h2>Services</h2>
+            <p>Features include drag functionality, smooth animations, and mobile support.</p>
+        </section>
+
+        <section id="portfolio" class="content-section">
+            <h2>Portfolio</h2>
+            <p>Showcase your work with this beautiful draggable menu interface.</p>
+        </section>
+
+        <section id="contact" class="content-section">
+            <h2>Contact</h2>
+            <p>Get in touch with us through the navigation menu.</p>
+        </section>
+    </main>
+
+    <!-- Info Panel -->
+    <div class="info-panel" id="infoPanel">
+        <p id="coordsDisplay">Position: X: 0, Y: 0</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
